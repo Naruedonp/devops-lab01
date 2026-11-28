@@ -1,4 +1,4 @@
-# DevOps Lab Project
+# DevOps Lab Project (Feature Version)
 โปรเจกต์สำหรับฝึกปฏิบัติการ DevOps รายวิชา 10306432
 
 ## Usage

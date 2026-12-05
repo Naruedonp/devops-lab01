@@ -7,3 +7,5 @@ hello.sh สคริปต์ทักทายจาก Lab B ของบท�
 ## วิธีใช้สคริปต์
 รันสคริปต์ตรวจ log ด้วยคำสั่ง
 ./scripts/check-errors.sh app.log
+## ก้าวต่อไป
+บทที่ 3: ผลัก repository นี้ขึ้น GitHub แล้วทำงานเป็นทีม
